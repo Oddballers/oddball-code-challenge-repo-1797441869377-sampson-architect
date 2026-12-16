@@ -1,0 +1,31 @@
+{
+  "accounts": [
+    {
+      "account_id": "A-1001",
+      "account_name": "Northwind Health",
+      "email": "ops@northwind.example",
+      "region": "us-east-1",
+      "consent": true,
+      "status": "active",
+      "updated_at": "2026-01-10T12:00:00Z"
+    },
+    {
+      "account_id": "A-1002",
+      "account_name": "Contoso Finance",
+      "email": "platform@contoso.example",
+      "region": "eu-west-1",
+      "consent": false,
+      "status": "pending",
+      "updated_at": "2026-01-11T09:30:00Z"
+    },
+    {
+      "account_id": "A-1003",
+      "account_name": "Fabrikam Retail",
+      "email": "data@fabrikam.example",
+      "region": "ap-southeast-2",
+      "consent": true,
+      "status": "active",
+      "updated_at": "2026-01-12T16:45:00Z"
+    }
+  ]
+}
